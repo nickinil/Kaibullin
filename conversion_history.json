@@ -1,0 +1,23 @@
+[
+  {
+    "from_currency": "USD",
+    "to_currency": "RUB",
+    "amount": 10,
+    "result": 925.5,
+    "date": "2026-04-28 10:15:00"
+  },
+  {
+    "from_currency": "EUR",
+    "to_currency": "RUB",
+    "amount": 5,
+    "result": 498.75,
+    "date": "2026-04-28 10:25:00"
+  },
+  {
+    "from_currency": "RUB",
+    "to_currency": "USD",
+    "amount": 1000,
+    "result": 10.81,
+    "date": "2026-04-28 10:40:00"
+  }
+]
